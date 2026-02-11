@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ranitaa 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff9ecf, #ffc1e3, #ff6fb5);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    max-width: 90%;
+    position: relative;
+}
+
+h1 {
+    color: #ff1493;
+    font-size: 2.4em;
+}
+
+p {
+    color: #ff4da6;
+    font-size: 1.3em;
+    margin-top: 10px;
+}
+
+#bear {
+    width: 150px;
+    margin: 20px 0;
+}
+
+.buttons {
+    margin-top: 30px;
+    position: relative;
+    height: 120px;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#yesBtn {
+    background: #ff4da6;
+    color: white;
+}
+
+#yesBtn:hover {
+    transform: scale(1.15);
+    background: #ff1a8c;
+}
+
+#noBtn {
+    background: #ccc;
+    position: absolute;
+}
+
+#message {
+    display: none;
+    font-size: 1.8em;
+    margin-top: 20px;
+    color: #ff1493;
+    font-weight: normal;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Ranitaa 💖</h1>
+    <img id="bear" src="https://i.gifer.com/7efs.gif" alt="Cute bear">
+    <p>Will you be my Valentine? 🥹💕</p>
+
+    <div class="buttons">
+        <button id="yesBtn">YES 💘</button>
+        <button id="noBtn">NO 😭</button>
+    </div>
+
+    <div id="message">
+        O7IBOKIII KATIIIIRAN 💕💖
+    </div>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+const message = document.getElementById("message");
+
+// Make "No" button escape
+function moveNoButton() {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+    noBtn.style.position = "fixed";
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+
+noBtn.addEventListener("mouseover", moveNoButton);
+noBtn.addEventListener("click", moveNoButton);
+
+// Yes button click
+yesBtn.addEventListener("click", function() {
+    message.style.display = "block";
+});
+</script>
+
+</body>
+</html>
